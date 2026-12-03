@@ -2,6 +2,30 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "03 Des 2026",
+        "Jam": "03:07:16 WIB",
+        "DateTime": "2026-12-02T20:07:16+00:00",
+        "Coordinates": "3.05,126.91",
+        "Lintang": "3.05 LU",
+        "Bujur": "126.91 BT",
+        "Magnitude": "5.2",
+        "Kedalaman": "80 km",
+        "Wilayah": "108 km Tenggara MELONGUANE-SULUT",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
+        "Tanggal": "02 Des 2026",
+        "Jam": "20:17:44 WIB",
+        "DateTime": "2026-12-02T13:17:44+00:00",
+        "Coordinates": "-0.76,99.71",
+        "Lintang": "0.76 LS",
+        "Bujur": "99.71 BT",
+        "Magnitude": "5.5",
+        "Kedalaman": "55 km",
+        "Wilayah": "49 km BaratDaya PARIAMAN-SUMBAR",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
         "Tanggal": "29 Nov 2026",
         "Jam": "22:18:57 WIB",
         "DateTime": "2026-11-29T15:18:57+00:00",
@@ -156,32 +180,8 @@
         "Kedalaman": "56 km",
         "Wilayah": "75 km BaratLaut INTANJAYA-PAPUATENGAH",
         "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "17 Nov 2026",
-        "Jam": "04:11:20 WIB",
-        "DateTime": "2026-11-16T21:11:20+00:00",
-        "Coordinates": "-6.03,131.62",
-        "Lintang": "6.03 LS",
-        "Bujur": "131.62 BT",
-        "Magnitude": "7.1",
-        "Kedalaman": "115 km",
-        "Wilayah": "130 km BaratDaya MALUKUTENGGARA",
-        "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "16 Nov 2026",
-        "Jam": "03:51:57 WIB",
-        "DateTime": "2026-11-15T20:51:57+00:00",
-        "Coordinates": "-5.97,128.82",
-        "Lintang": "5.97 LS",
-        "Bujur": "128.82 BT",
-        "Magnitude": "5.4",
-        "Kedalaman": "323 km",
-        "Wilayah": "265 km Tenggara BURUSELATAN-MALUKU",
-        "Potensi": "Tidak berpotensi tsunami"
       }
     ]
   },
-  "fetchedAtUTC": "2026-12-02T01:39:26Z"
+  "fetchedAtUTC": "2026-12-03T00:03:13Z"
 }
