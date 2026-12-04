@@ -3,6 +3,18 @@
     "gempa": [
       {
         "Tanggal": "03 Des 2026",
+        "Jam": "18:32:10 WIB",
+        "DateTime": "2026-12-03T11:32:10+00:00",
+        "Coordinates": "-8.37,121.40",
+        "Lintang": "8.37 LS",
+        "Bujur": "121.40 BT",
+        "Magnitude": "5.5",
+        "Kedalaman": "10 km",
+        "Wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
+        "Tanggal": "03 Des 2026",
         "Jam": "03:07:16 WIB",
         "DateTime": "2026-12-02T20:07:16+00:00",
         "Coordinates": "3.05,126.91",
@@ -168,20 +180,8 @@
         "Kedalaman": "10 km",
         "Wilayah": "49 km TimurLaut RUTENG-MANGGARAI-NTT",
         "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "18 Nov 2026",
-        "Jam": "10:24:03 WIB",
-        "DateTime": "2026-11-18T03:24:03+00:00",
-        "Coordinates": "-2.83,136.73",
-        "Lintang": "2.83 LS",
-        "Bujur": "136.73 BT",
-        "Magnitude": "5.3",
-        "Kedalaman": "56 km",
-        "Wilayah": "75 km BaratLaut INTANJAYA-PAPUATENGAH",
-        "Potensi": "Tidak berpotensi tsunami"
       }
     ]
   },
-  "fetchedAtUTC": "2026-12-03T00:03:13Z"
+  "fetchedAtUTC": "2026-12-04T00:54:33Z"
 }
