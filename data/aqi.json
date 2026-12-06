@@ -2,13 +2,12 @@
   "Jakarta Timur": {
     "status": "ok",
     "data": {
-      "aqi": 86,
-      "idx": 8294,
+      "aqi": 35,
+      "idx": 9495,
       "attributions": [
         {
-          "url": "http://www.bmkg.go.id/",
-          "name": "BMKG | Badan Meteorologi, Klimatologi dan Geofisika",
-          "logo": "Indonesia-Badan-Meteorologi-Klimatologi-dan-Geofisika.png"
+          "url": "https://eqms.doe.gov.my/",
+          "name": "Malaysia Department of Environment (DOE); Air Polluant Index Management System"
         },
         {
           "url": "https://waqi.info/",
@@ -17,203 +16,211 @@
       ],
       "city": {
         "geo": [
-          -6.155,
-          106.846
+          1.389489,
+          104.149586
         ],
-        "name": "Kemayoran, Indonesia",
-        "url": "https://aqicn.org/city/indonesia/kemayoran",
+        "name": "Pengerang, Johor, Malaysia",
+        "url": "https://aqicn.org/city/malaysia/johor/pengerang",
         "location": ""
       },
-      "dominentpol": "pm25",
+      "dominentpol": "",
       "iaqi": {
+        "aqi": {
+          "v": 35
+        },
         "dew": {
-          "v": 22
+          "v": 25
         },
         "h": {
-          "v": 49
+          "v": 94
+        },
+        "no2": {
+          "v": 0.5
         },
         "p": {
-          "v": 1008
+          "v": 1011
+        },
+        "pm10": {
+          "v": 22
         },
         "pm25": {
-          "v": 86
+          "v": 47
+        },
+        "so2": {
+          "v": 0.7
         },
         "t": {
-          "v": 34
+          "v": 26
         },
         "w": {
-          "v": 3.6
+          "v": 2
+        },
+        "wg": {
+          "v": 11.3
         }
       },
       "time": {
-        "s": "2026-12-06 13:00:00",
-        "tz": "+07:00",
-        "v": 1796562000,
-        "iso": "2026-12-06T13:00:00+07:00"
+        "s": "2026-12-07 00:00:00",
+        "tz": "+08:00",
+        "v": 1796601600,
+        "iso": "2026-12-07T00:00:00+08:00"
       },
       "forecast": {
         "daily": {
           "pm10": [
             {
-              "avg": 97,
-              "day": "2026-12-04",
-              "max": 150,
-              "min": 70
-            },
-            {
-              "avg": 73,
+              "avg": 15,
               "day": "2026-12-05",
-              "max": 91,
-              "min": 50
+              "max": 19,
+              "min": 6
             },
             {
-              "avg": 71,
+              "avg": 20,
               "day": "2026-12-06",
-              "max": 92,
-              "min": 57
+              "max": 26,
+              "min": 15
             },
             {
-              "avg": 73,
+              "avg": 20,
               "day": "2026-12-07",
-              "max": 106,
-              "min": 53
+              "max": 26,
+              "min": 17
             },
             {
-              "avg": 65,
+              "avg": 17,
               "day": "2026-12-08",
-              "max": 87,
-              "min": 30
+              "max": 19,
+              "min": 10
             },
             {
-              "avg": 73,
+              "avg": 9,
               "day": "2026-12-09",
-              "max": 88,
-              "min": 57
+              "max": 15,
+              "min": 2
             },
             {
-              "avg": 65,
+              "avg": 6,
               "day": "2026-12-10",
-              "max": 89,
-              "min": 21
+              "max": 7,
+              "min": 1
             },
             {
-              "avg": 86,
+              "avg": 3,
               "day": "2026-12-11",
-              "max": 109,
-              "min": 63
+              "max": 7,
+              "min": 1
+            },
+            {
+              "avg": 7,
+              "day": "2026-12-12",
+              "max": 15,
+              "min": 1
             }
           ],
           "pm25": [
             {
-              "avg": 173,
-              "day": "2026-12-04",
-              "max": 201,
-              "min": 157
-            },
-            {
-              "avg": 141,
+              "avg": 40,
               "day": "2026-12-05",
-              "max": 170,
-              "min": 95
+              "max": 63,
+              "min": 30
             },
             {
-              "avg": 158,
+              "avg": 56,
               "day": "2026-12-06",
-              "max": 165,
-              "min": 146
+              "max": 68,
+              "min": 42
             },
             {
-              "avg": 158,
+              "avg": 59,
               "day": "2026-12-07",
-              "max": 173,
-              "min": 142
+              "max": 68,
+              "min": 42
             },
             {
-              "avg": 131,
+              "avg": 58,
               "day": "2026-12-08",
-              "max": 160,
-              "min": 74
+              "max": 68,
+              "min": 42
             },
             {
-              "avg": 149,
+              "avg": 36,
               "day": "2026-12-09",
-              "max": 164,
-              "min": 132
+              "max": 42,
+              "min": 28
             },
             {
-              "avg": 135,
+              "avg": 29,
               "day": "2026-12-10",
-              "max": 170,
-              "min": 59
+              "max": 39,
+              "min": 21
             },
             {
-              "avg": 171,
+              "avg": 30,
               "day": "2026-12-11",
-              "max": 190,
-              "min": 151
+              "max": 39,
+              "min": 20
+            },
+            {
+              "avg": 26,
+              "day": "2026-12-12",
+              "max": 30,
+              "min": 21
             }
           ],
           "uvi": [
             {
-              "avg": 2,
-              "day": "2026-12-04",
-              "max": 7,
-              "min": 0
-            },
-            {
-              "avg": 2,
-              "day": "2026-12-05",
-              "max": 8,
-              "min": 0
-            },
-            {
               "avg": 3,
               "day": "2026-12-06",
+              "max": 10,
+              "min": 0
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-07",
+              "max": 11,
+              "min": 0
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-08",
+              "max": 11,
+              "min": 0
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-09",
               "max": 9,
               "min": 0
             },
             {
               "avg": 2,
-              "day": "2026-12-07",
-              "max": 7,
-              "min": 0
-            },
-            {
-              "avg": 2,
-              "day": "2026-12-08",
-              "max": 5,
-              "min": 0
-            },
-            {
-              "avg": 3,
-              "day": "2026-12-09",
-              "max": 8,
-              "min": 0
-            },
-            {
-              "avg": 3,
               "day": "2026-12-10",
-              "max": 7,
+              "max": 10,
+              "min": 0
+            },
+            {
+              "avg": 0,
+              "day": "2026-12-11",
+              "max": 1,
               "min": 0
             }
           ]
         }
       },
       "debug": {
-        "sync": "2026-12-06T16:06:25+09:00"
+        "sync": "2026-12-07T01:13:06+09:00"
       }
     }
   },
   "Bandung": {
     "status": "ok",
     "data": {
-      "aqi": 86,
-      "idx": 8294,
+      "aqi": 30,
+      "idx": 2613,
       "attributions": [
         {
-          "url": "http://www.bmkg.go.id/",
-          "name": "BMKG | Badan Meteorologi, Klimatologi dan Geofisika",
-          "logo": "Indonesia-Badan-Meteorologi-Klimatologi-dan-Geofisika.png"
+          "url": "https://eqms.doe.gov.my/",
+          "name": "Malaysia Department of Environment (DOE); Air Polluant Index Management System"
         },
         {
           "url": "https://waqi.info/",
@@ -222,203 +229,211 @@
       ],
       "city": {
         "geo": [
-          -6.155,
-          106.846
+          1.454853,
+          110.491505
         ],
-        "name": "Kemayoran, Indonesia",
-        "url": "https://aqicn.org/city/indonesia/kemayoran",
+        "name": "Samarahan, Sarawak, Malaysia",
+        "url": "https://aqicn.org/city/malaysia/sarawak/samarahan",
         "location": ""
       },
-      "dominentpol": "pm25",
+      "dominentpol": "",
       "iaqi": {
+        "aqi": {
+          "v": 30
+        },
         "dew": {
-          "v": 22
+          "v": 26
         },
         "h": {
-          "v": 49
+          "v": 94
         },
         "p": {
-          "v": 1008
+          "v": 1011
+        },
+        "pm10": {
+          "v": 25
         },
         "pm25": {
-          "v": 86
+          "v": 52
         },
         "t": {
-          "v": 34
+          "v": 27
         },
         "w": {
-          "v": 3.6
+          "v": 1
+        },
+        "wg": {
+          "v": 13.8
         }
       },
       "time": {
-        "s": "2026-12-06 13:00:00",
-        "tz": "+07:00",
-        "v": 1796562000,
-        "iso": "2026-12-06T13:00:00+07:00"
+        "s": "2026-12-07 00:00:00",
+        "tz": "+08:00",
+        "v": 1796601600,
+        "iso": "2026-12-07T00:00:00+08:00"
       },
       "forecast": {
         "daily": {
           "pm10": [
             {
-              "avg": 97,
-              "day": "2026-12-04",
-              "max": 150,
-              "min": 70
-            },
-            {
-              "avg": 73,
+              "avg": 7,
               "day": "2026-12-05",
-              "max": 91,
-              "min": 50
+              "max": 7,
+              "min": 2
             },
             {
-              "avg": 71,
+              "avg": 10,
               "day": "2026-12-06",
-              "max": 92,
-              "min": 57
+              "max": 10,
+              "min": 8
             },
             {
-              "avg": 73,
+              "avg": 10,
               "day": "2026-12-07",
-              "max": 106,
-              "min": 53
+              "max": 10,
+              "min": 8
             },
             {
-              "avg": 65,
+              "avg": 9,
               "day": "2026-12-08",
-              "max": 87,
-              "min": 30
+              "max": 10,
+              "min": 7
             },
             {
-              "avg": 73,
+              "avg": 5,
               "day": "2026-12-09",
-              "max": 88,
-              "min": 57
+              "max": 8,
+              "min": 1
             },
             {
-              "avg": 65,
+              "avg": 1,
               "day": "2026-12-10",
-              "max": 89,
-              "min": 21
+              "max": 2,
+              "min": 1
             },
             {
-              "avg": 86,
+              "avg": 6,
               "day": "2026-12-11",
-              "max": 109,
-              "min": 63
+              "max": 10,
+              "min": 1
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-12",
+              "max": 3,
+              "min": 1
             }
           ],
           "pm25": [
             {
-              "avg": 173,
-              "day": "2026-12-04",
-              "max": 201,
-              "min": 157
-            },
-            {
-              "avg": 141,
+              "avg": 28,
               "day": "2026-12-05",
-              "max": 170,
-              "min": 95
+              "max": 30,
+              "min": 21
             },
             {
-              "avg": 158,
+              "avg": 39,
               "day": "2026-12-06",
-              "max": 165,
-              "min": 146
+              "max": 43,
+              "min": 30
             },
             {
-              "avg": 158,
+              "avg": 36,
               "day": "2026-12-07",
-              "max": 173,
-              "min": 142
+              "max": 43,
+              "min": 30
             },
             {
-              "avg": 131,
+              "avg": 34,
               "day": "2026-12-08",
-              "max": 160,
-              "min": 74
+              "max": 43,
+              "min": 30
             },
             {
-              "avg": 149,
+              "avg": 27,
               "day": "2026-12-09",
-              "max": 164,
-              "min": 132
+              "max": 32,
+              "min": 21
             },
             {
-              "avg": 135,
+              "avg": 21,
               "day": "2026-12-10",
-              "max": 170,
-              "min": 59
+              "max": 21,
+              "min": 13
             },
             {
-              "avg": 171,
+              "avg": 28,
               "day": "2026-12-11",
-              "max": 190,
-              "min": 151
+              "max": 41,
+              "min": 21
+            },
+            {
+              "avg": 22,
+              "day": "2026-12-12",
+              "max": 23,
+              "min": 21
             }
           ],
           "uvi": [
             {
-              "avg": 2,
-              "day": "2026-12-04",
-              "max": 7,
-              "min": 0
-            },
-            {
-              "avg": 2,
+              "avg": 3,
               "day": "2026-12-05",
-              "max": 8,
+              "max": 10,
               "min": 0
             },
             {
               "avg": 3,
               "day": "2026-12-06",
+              "max": 11,
+              "min": 0
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-07",
               "max": 9,
               "min": 0
             },
             {
               "avg": 2,
-              "day": "2026-12-07",
-              "max": 7,
-              "min": 0
-            },
-            {
-              "avg": 2,
               "day": "2026-12-08",
-              "max": 5,
-              "min": 0
-            },
-            {
-              "avg": 3,
-              "day": "2026-12-09",
               "max": 8,
               "min": 0
             },
             {
-              "avg": 3,
+              "avg": 2,
+              "day": "2026-12-09",
+              "max": 11,
+              "min": 0
+            },
+            {
+              "avg": 2,
               "day": "2026-12-10",
-              "max": 7,
+              "max": 9,
+              "min": 0
+            },
+            {
+              "avg": 0,
+              "day": "2026-12-11",
+              "max": 1,
               "min": 0
             }
           ]
         }
       },
       "debug": {
-        "sync": "2026-12-06T16:06:25+09:00"
+        "sync": "2026-12-07T01:23:58+09:00"
       }
     }
   },
   "Surabaya": {
     "status": "ok",
     "data": {
-      "aqi": 83,
-      "idx": 13647,
+      "aqi": 34,
+      "idx": 2616,
       "attributions": [
         {
-          "url": "http://www.bmkg.go.id/",
-          "name": "BMKG | Badan Meteorologi, Klimatologi dan Geofisika",
-          "logo": "Indonesia-Badan-Meteorologi-Klimatologi-dan-Geofisika.png"
+          "url": "https://eqms.doe.gov.my/",
+          "name": "Malaysia Department of Environment (DOE); Air Polluant Index Management System"
         },
         {
           "url": "https://waqi.info/",
@@ -427,206 +442,202 @@
       ],
       "city": {
         "geo": [
-          -7.9551897,
-          112.6119383
+          1.219656,
+          111.464792
         ],
-        "name": "Malang, Indonesia",
-        "url": "https://aqicn.org/city/indonesia/malang",
+        "name": "Sri Aman, Sarawak, Malaysia",
+        "url": "https://aqicn.org/city/malaysia/sarawak/sri-aman",
         "location": ""
       },
-      "dominentpol": "pm25",
+      "dominentpol": "",
       "iaqi": {
+        "aqi": {
+          "v": 34
+        },
         "dew": {
-          "v": 25
+          "v": 26
         },
         "h": {
-          "v": 60.5
+          "v": 94
         },
         "p": {
-          "v": 1008
+          "v": 1010
+        },
+        "pm10": {
+          "v": 21
         },
         "pm25": {
-          "v": 83
+          "v": 44
         },
         "t": {
-          "v": 33.5
+          "v": 27
         },
         "w": {
-          "v": 4.3
-        },
-        "wg": {
-          "v": 8.7
+          "v": 0.5
         }
       },
       "time": {
-        "s": "2026-12-06 13:00:00",
-        "tz": "+07:00",
-        "v": 1796562000,
-        "iso": "2026-12-06T13:00:00+07:00"
+        "s": "2026-12-07 00:00:00",
+        "tz": "+08:00",
+        "v": 1796601600,
+        "iso": "2026-12-07T00:00:00+08:00"
       },
       "forecast": {
         "daily": {
           "pm10": [
             {
-              "avg": 37,
-              "day": "2026-12-04",
-              "max": 46,
-              "min": 26
-            },
-            {
-              "avg": 29,
+              "avg": 8,
               "day": "2026-12-05",
-              "max": 48,
-              "min": 11
+              "max": 10,
+              "min": 7
             },
             {
-              "avg": 34,
+              "avg": 9,
               "day": "2026-12-06",
-              "max": 49,
-              "min": 26
+              "max": 10,
+              "min": 6
             },
             {
-              "avg": 46,
+              "avg": 8,
               "day": "2026-12-07",
-              "max": 64,
-              "min": 12
+              "max": 10,
+              "min": 7
             },
             {
-              "avg": 54,
+              "avg": 8,
               "day": "2026-12-08",
-              "max": 85,
-              "min": 19
+              "max": 10,
+              "min": 3
             },
             {
-              "avg": 56,
+              "avg": 5,
               "day": "2026-12-09",
-              "max": 87,
-              "min": 33
+              "max": 9,
+              "min": 1
             },
             {
-              "avg": 55,
+              "avg": 1,
               "day": "2026-12-10",
-              "max": 73,
-              "min": 32
+              "max": 3,
+              "min": 1
             },
             {
-              "avg": 72,
+              "avg": 5,
               "day": "2026-12-11",
-              "max": 73,
-              "min": 71
+              "max": 7,
+              "min": 1
+            },
+            {
+              "avg": 7,
+              "day": "2026-12-12",
+              "max": 10,
+              "min": 1
             }
           ],
           "pm25": [
             {
-              "avg": 81,
-              "day": "2026-12-04",
-              "max": 103,
-              "min": 66
-            },
-            {
-              "avg": 66,
+              "avg": 35,
               "day": "2026-12-05",
-              "max": 101,
-              "min": 34
+              "max": 42,
+              "min": 30
             },
             {
-              "avg": 84,
+              "avg": 36,
               "day": "2026-12-06",
-              "max": 113,
-              "min": 68
+              "max": 42,
+              "min": 25
             },
             {
-              "avg": 109,
+              "avg": 35,
               "day": "2026-12-07",
-              "max": 156,
-              "min": 46
+              "max": 42,
+              "min": 30
             },
             {
-              "avg": 125,
+              "avg": 36,
               "day": "2026-12-08",
-              "max": 177,
-              "min": 58
+              "max": 42,
+              "min": 24
             },
             {
-              "avg": 135,
+              "avg": 28,
               "day": "2026-12-09",
-              "max": 181,
-              "min": 92
+              "max": 35,
+              "min": 21
             },
             {
-              "avg": 138,
+              "avg": 21,
               "day": "2026-12-10",
-              "max": 169,
-              "min": 78
+              "max": 23,
+              "min": 19
             },
             {
-              "avg": 167,
+              "avg": 27,
               "day": "2026-12-11",
-              "max": 171,
-              "min": 165
+              "max": 30,
+              "min": 21
+            },
+            {
+              "avg": 35,
+              "day": "2026-12-12",
+              "max": 42,
+              "min": 21
             }
           ],
           "uvi": [
             {
-              "avg": 3,
-              "day": "2026-12-04",
-              "max": 9,
-              "min": 0
-            },
-            {
-              "avg": 3,
-              "day": "2026-12-05",
-              "max": 9,
-              "min": 0
-            },
-            {
-              "avg": 3,
+              "avg": 4,
               "day": "2026-12-06",
-              "max": 10,
+              "max": 11,
               "min": 0
             },
             {
               "avg": 3,
               "day": "2026-12-07",
-              "max": 10,
+              "max": 11,
               "min": 0
             },
             {
               "avg": 2,
               "day": "2026-12-08",
-              "max": 6,
+              "max": 9,
               "min": 0
             },
             {
-              "avg": 3,
+              "avg": 2,
               "day": "2026-12-09",
+              "max": 11,
+              "min": 0
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-10",
               "max": 8,
               "min": 0
             },
             {
-              "avg": 5,
-              "day": "2026-12-10",
-              "max": 10,
+              "avg": 0,
+              "day": "2026-12-11",
+              "max": 1,
               "min": 0
             }
           ]
         }
       },
       "debug": {
-        "sync": "2026-12-06T16:06:27+09:00"
+        "sync": "2026-12-07T01:23:58+09:00"
       }
     }
   },
   "Yogyakarta": {
     "status": "ok",
     "data": {
-      "aqi": 72,
-      "idx": 13653,
+      "aqi": 34,
+      "idx": 2616,
       "attributions": [
         {
-          "url": "http://www.bmkg.go.id/",
-          "name": "BMKG | Badan Meteorologi, Klimatologi dan Geofisika",
-          "logo": "Indonesia-Badan-Meteorologi-Klimatologi-dan-Geofisika.png"
+          "url": "https://eqms.doe.gov.my/",
+          "name": "Malaysia Department of Environment (DOE); Air Polluant Index Management System"
         },
         {
           "url": "https://waqi.info/",
@@ -635,192 +646,192 @@
       ],
       "city": {
         "geo": [
-          -7.731,
-          110.354
+          1.219656,
+          111.464792
         ],
-        "name": "Sleman, Indonesia",
-        "url": "https://aqicn.org/city/indonesia/sleman",
+        "name": "Sri Aman, Sarawak, Malaysia",
+        "url": "https://aqicn.org/city/malaysia/sarawak/sri-aman",
         "location": ""
       },
-      "dominentpol": "pm25",
+      "dominentpol": "",
       "iaqi": {
+        "aqi": {
+          "v": 34
+        },
+        "dew": {
+          "v": 26
+        },
         "h": {
-          "v": 77
+          "v": 94
         },
         "p": {
-          "v": 1011
+          "v": 1010
+        },
+        "pm10": {
+          "v": 21
         },
         "pm25": {
-          "v": 72
+          "v": 44
         },
         "t": {
-          "v": 18.8
+          "v": 27
         },
         "w": {
-          "v": 4
-        },
-        "wg": {
-          "v": 4
+          "v": 0.5
         }
       },
       "time": {
-        "s": "2026-12-06 13:00:00",
-        "tz": "+07:00",
-        "v": 1796562000,
-        "iso": "2026-12-06T13:00:00+07:00"
+        "s": "2026-12-07 00:00:00",
+        "tz": "+08:00",
+        "v": 1796601600,
+        "iso": "2026-12-07T00:00:00+08:00"
       },
       "forecast": {
         "daily": {
           "pm10": [
             {
-              "avg": 50,
-              "day": "2026-12-04",
-              "max": 66,
-              "min": 30
-            },
-            {
-              "avg": 39,
+              "avg": 8,
               "day": "2026-12-05",
-              "max": 54,
-              "min": 27
+              "max": 10,
+              "min": 7
             },
             {
-              "avg": 54,
+              "avg": 9,
               "day": "2026-12-06",
-              "max": 77,
-              "min": 25
+              "max": 10,
+              "min": 6
             },
             {
-              "avg": 72,
+              "avg": 8,
               "day": "2026-12-07",
-              "max": 106,
-              "min": 29
+              "max": 10,
+              "min": 7
             },
             {
-              "avg": 66,
+              "avg": 8,
               "day": "2026-12-08",
-              "max": 106,
-              "min": 25
+              "max": 10,
+              "min": 3
             },
             {
-              "avg": 75,
+              "avg": 5,
               "day": "2026-12-09",
-              "max": 90,
-              "min": 53
+              "max": 9,
+              "min": 1
             },
             {
-              "avg": 73,
+              "avg": 1,
               "day": "2026-12-10",
-              "max": 88,
-              "min": 56
+              "max": 3,
+              "min": 1
             },
             {
-              "avg": 85,
+              "avg": 5,
               "day": "2026-12-11",
-              "max": 93,
-              "min": 79
+              "max": 7,
+              "min": 1
+            },
+            {
+              "avg": 7,
+              "day": "2026-12-12",
+              "max": 10,
+              "min": 1
             }
           ],
           "pm25": [
             {
-              "avg": 101,
-              "day": "2026-12-04",
-              "max": 155,
-              "min": 73
-            },
-            {
-              "avg": 77,
+              "avg": 35,
               "day": "2026-12-05",
-              "max": 115,
-              "min": 59
+              "max": 42,
+              "min": 30
             },
             {
-              "avg": 120,
+              "avg": 36,
               "day": "2026-12-06",
-              "max": 167,
-              "min": 71
+              "max": 42,
+              "min": 25
             },
             {
-              "avg": 157,
+              "avg": 35,
               "day": "2026-12-07",
-              "max": 197,
-              "min": 84
+              "max": 42,
+              "min": 30
             },
             {
-              "avg": 150,
+              "avg": 36,
               "day": "2026-12-08",
-              "max": 196,
-              "min": 70
+              "max": 42,
+              "min": 24
             },
             {
-              "avg": 167,
+              "avg": 28,
               "day": "2026-12-09",
-              "max": 181,
-              "min": 151
+              "max": 35,
+              "min": 21
             },
             {
-              "avg": 167,
+              "avg": 21,
               "day": "2026-12-10",
-              "max": 184,
-              "min": 154
+              "max": 23,
+              "min": 19
             },
             {
-              "avg": 182,
+              "avg": 27,
               "day": "2026-12-11",
-              "max": 191,
-              "min": 176
+              "max": 30,
+              "min": 21
+            },
+            {
+              "avg": 35,
+              "day": "2026-12-12",
+              "max": 42,
+              "min": 21
             }
           ],
           "uvi": [
             {
-              "avg": 3,
-              "day": "2026-12-04",
-              "max": 9,
-              "min": 0
-            },
-            {
               "avg": 4,
-              "day": "2026-12-05",
+              "day": "2026-12-06",
               "max": 11,
               "min": 0
             },
             {
               "avg": 3,
-              "day": "2026-12-06",
-              "max": 10,
-              "min": 0
-            },
-            {
-              "avg": 4,
               "day": "2026-12-07",
               "max": 11,
               "min": 0
             },
             {
-              "avg": 3,
+              "avg": 2,
               "day": "2026-12-08",
+              "max": 9,
+              "min": 0
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-09",
+              "max": 11,
+              "min": 0
+            },
+            {
+              "avg": 2,
+              "day": "2026-12-10",
               "max": 8,
               "min": 0
             },
             {
-              "avg": 3,
-              "day": "2026-12-09",
-              "max": 10,
-              "min": 0
-            },
-            {
-              "avg": 5,
-              "day": "2026-12-10",
-              "max": 11,
+              "avg": 0,
+              "day": "2026-12-11",
+              "max": 1,
               "min": 0
             }
           ]
         }
       },
       "debug": {
-        "sync": "2026-12-06T16:06:26+09:00"
+        "sync": "2026-12-07T01:23:58+09:00"
       }
     }
   },
-  "fetchedAtUTC": "2026-12-06T07:23:02Z"
+  "fetchedAtUTC": "2026-12-06T17:02:52Z"
 }
