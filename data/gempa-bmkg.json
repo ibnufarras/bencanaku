@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "09 Des 2026",
+        "Jam": "16:54:58 WIB",
+        "DateTime": "2026-12-09T09:54:58+00:00",
+        "Coordinates": "-6.09,131.56",
+        "Lintang": "6.09 LS",
+        "Bujur": "131.56 BT",
+        "Magnitude": "5.2",
+        "Kedalaman": "111 km",
+        "Wilayah": "138 km BaratDaya MALUKUTENGGARA",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
         "Tanggal": "08 Des 2026",
         "Jam": "12:56:01 WIB",
         "DateTime": "2026-12-08T05:56:01+00:00",
@@ -168,20 +180,8 @@
         "Kedalaman": "141 km",
         "Wilayah": "87 km TimurLaut MALUKUBRTDAYA",
         "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "22 Nov 2026",
-        "Jam": "14:54:39 WIB",
-        "DateTime": "2026-11-22T07:54:39+00:00",
-        "Coordinates": "3.12,126.57",
-        "Lintang": "3.12 LU",
-        "Bujur": "126.57 BT",
-        "Magnitude": "5.4",
-        "Kedalaman": "10 km",
-        "Wilayah": "98 km BaratDaya MELONGUANE-SULUT",
-        "Potensi": "Tidak berpotensi tsunami"
       }
     ]
   },
-  "fetchedAtUTC": "2026-12-08T23:57:26Z"
+  "fetchedAtUTC": "2026-12-09T10:24:14Z"
 }
