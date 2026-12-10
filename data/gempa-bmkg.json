@@ -2,6 +2,30 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "10 Des 2026",
+        "Jam": "01:01:21 WIB",
+        "DateTime": "2026-12-09T18:01:21+00:00",
+        "Coordinates": "-8.89,111.44",
+        "Lintang": "8.89 LS",
+        "Bujur": "111.44 BT",
+        "Magnitude": "5.3",
+        "Kedalaman": "10 km",
+        "Wilayah": "87 km Tenggara PACITAN-JATIM",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
+        "Tanggal": "09 Des 2026",
+        "Jam": "18:07:17 WIB",
+        "DateTime": "2026-12-09T11:07:17+00:00",
+        "Coordinates": "3.80,123.06",
+        "Lintang": "3.80 LU",
+        "Bujur": "123.06 BT",
+        "Magnitude": "5.3",
+        "Kedalaman": "534 km",
+        "Wilayah": "270 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
         "Tanggal": "09 Des 2026",
         "Jam": "16:54:58 WIB",
         "DateTime": "2026-12-09T09:54:58+00:00",
@@ -156,32 +180,8 @@
         "Kedalaman": "56 km",
         "Wilayah": "56 km TimurLaut PULAUPUAH-SULTENG",
         "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "23 Nov 2026",
-        "Jam": "18:24:32 WIB",
-        "DateTime": "2026-11-23T11:24:32+00:00",
-        "Coordinates": "1.44,131.96",
-        "Lintang": "1.44 LU",
-        "Bujur": "131.96 BT",
-        "Magnitude": "5.3",
-        "Kedalaman": "10 km",
-        "Wilayah": "241 km TimurLaut RAJAAMPAT-PAPUABRTDY",
-        "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "23 Nov 2026",
-        "Jam": "14:36:24 WIB",
-        "DateTime": "2026-11-23T07:36:24+00:00",
-        "Coordinates": "-7.63,128.38",
-        "Lintang": "7.63 LS",
-        "Bujur": "128.38 BT",
-        "Magnitude": "5.4",
-        "Kedalaman": "141 km",
-        "Wilayah": "87 km TimurLaut MALUKUBRTDAYA",
-        "Potensi": "Tidak berpotensi tsunami"
       }
     ]
   },
-  "fetchedAtUTC": "2026-12-09T10:24:14Z"
+  "fetchedAtUTC": "2026-12-10T01:20:39Z"
 }
