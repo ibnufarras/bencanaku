@@ -2,6 +2,30 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "24 Des 2026",
+        "Jam": "21:37:10 WIB",
+        "DateTime": "2026-12-24T14:37:10+00:00",
+        "Coordinates": "5.62,126.52",
+        "Lintang": "5.62 LU",
+        "Bujur": "126.52 BT",
+        "Magnitude": "5.6",
+        "Kedalaman": "53 km",
+        "Wilayah": "114 km BaratLaut PULAUKARATUNG-SULUT",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
+        "Tanggal": "24 Des 2026",
+        "Jam": "21:22:38 WIB",
+        "DateTime": "2026-12-24T14:22:38+00:00",
+        "Coordinates": "-2.28,98.71",
+        "Lintang": "2.28 LS",
+        "Bujur": "98.71 BT",
+        "Magnitude": "5.4",
+        "Kedalaman": "10 km",
+        "Wilayah": "99 km BaratDaya KEP-MENTAWAI-SUMBAR",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
         "Tanggal": "22 Des 2026",
         "Jam": "16:30:16 WIB",
         "DateTime": "2026-12-22T09:30:16+00:00",
@@ -156,32 +180,8 @@
         "Kedalaman": "595 km",
         "Wilayah": "89 km TimurLaut BANGKALAN-JATIM",
         "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "03 Des 2026",
-        "Jam": "18:32:10 WIB",
-        "DateTime": "2026-12-03T11:32:10+00:00",
-        "Coordinates": "-8.37,121.40",
-        "Lintang": "8.37 LS",
-        "Bujur": "121.40 BT",
-        "Magnitude": "5.5",
-        "Kedalaman": "10 km",
-        "Wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT",
-        "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "03 Des 2026",
-        "Jam": "03:07:16 WIB",
-        "DateTime": "2026-12-02T20:07:16+00:00",
-        "Coordinates": "3.05,126.91",
-        "Lintang": "3.05 LU",
-        "Bujur": "126.91 BT",
-        "Magnitude": "5.2",
-        "Kedalaman": "80 km",
-        "Wilayah": "108 km Tenggara MELONGUANE-SULUT",
-        "Potensi": "Tidak berpotensi tsunami"
       }
     ]
   },
-  "fetchedAtUTC": "2026-12-24T13:29:23Z"
+  "fetchedAtUTC": "2026-12-24T19:50:49Z"
 }
