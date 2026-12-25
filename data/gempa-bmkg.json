@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "26 Des 2026",
+        "Jam": "04:52:21 WIB",
+        "DateTime": "2026-12-25T21:52:21+00:00",
+        "Coordinates": "0.97,119.82",
+        "Lintang": "0.97 LU",
+        "Bujur": "119.82 BT",
+        "Magnitude": "5.9",
+        "Kedalaman": "10 km",
+        "Wilayah": "104 km BaratLaut TOLI-TOLI-SULTENG",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
         "Tanggal": "24 Des 2026",
         "Jam": "21:37:10 WIB",
         "DateTime": "2026-12-24T14:37:10+00:00",
@@ -168,20 +180,8 @@
         "Kedalaman": "28 km",
         "Wilayah": "74 km BaratLaut ROTENDAO-NTT",
         "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "06 Des 2026",
-        "Jam": "13:03:18 WIB",
-        "DateTime": "2026-12-06T06:03:18+00:00",
-        "Coordinates": "-6.25,113.07",
-        "Lintang": "6.25 LS",
-        "Bujur": "113.07 BT",
-        "Magnitude": "5.1",
-        "Kedalaman": "595 km",
-        "Wilayah": "89 km TimurLaut BANGKALAN-JATIM",
-        "Potensi": "Tidak berpotensi tsunami"
       }
     ]
   },
-  "fetchedAtUTC": "2026-12-25T19:37:59Z"
+  "fetchedAtUTC": "2026-12-25T23:46:07Z"
 }
