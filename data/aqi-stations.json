@@ -1,190 +1,16 @@
 {
-  "fetchedAtUTC": "2026-12-26T05:44:32Z",
+  "fetchedAtUTC": "2026-12-26T12:53:25Z",
   "stations": [
     {
-      "name": "Batu Pahat, Johor, Malaysia",
-      "lat": 1.919323,
-      "lon": 102.866618,
-      "aqi": 21
+      "name": "Batu Muda,Kuala Lumpur, Wilayah Persekutuan, Malaysia",
+      "lat": 3.212439,
+      "lon": 101.682228,
+      "aqi": 50
     },
     {
-      "name": "Port Dickson, Negeri Sembilan, Malaysia",
-      "lat": 2.441383,
-      "lon": 101.866858,
-      "aqi": 29
-    },
-    {
-      "name": "Rusamilae, Mueang, Pattani, Thailand (ต.รูสะมิแล อ.เมือง จ.ปัตตานี)",
-      "lat": 6.8732,
-      "lon": 101.22251,
-      "aqi": 73
-    },
-    {
-      "name": "Ipoh",
-      "lat": 4.61175,
-      "lon": 101.113506,
-      "aqi": 52
-    },
-    {
-      "name": "Tawau, Sabah, Malaysia",
-      "lat": 4.249786,
-      "lon": 117.935864,
-      "aqi": 41
-    },
-    {
-      "name": "Indera Mahkota, Kuantan, Pahang, Malaysia",
-      "lat": 3.819217,
-      "lon": 103.29655,
-      "aqi": 17
-    },
-    {
-      "name": "Kuala Terengganu, Terengganu, Malaysia",
-      "lat": 5.308094,
-      "lon": 103.120392,
-      "aqi": 34
-    },
-    {
-      "name": "Sarikei, Sarawak, Malaysia",
-      "lat": 2.132809,
-      "lon": 111.52287,
-      "aqi": 43
-    },
-    {
-      "name": "Besut, Terengganu, Malaysia",
-      "lat": 5.748449,
-      "lon": 102.515632,
-      "aqi": 29
-    },
-    {
-      "name": "Alor Setar, Kedah, Malaysia",
-      "lat": 6.137244,
-      "lon": 100.346815,
-      "aqi": 45
-    },
-    {
-      "name": "Seberang Jaya 2, Perai, Pulau Pinang, Malaysia",
-      "lat": 5.39817,
-      "lon": 100.403947,
-      "aqi": 52
-    },
-    {
-      "name": "Limbang, Sarawak, Malaysia",
-      "lat": 4.758891,
-      "lon": 115.013667,
-      "aqi": 33
-    },
-    {
-      "name": "Jerantut, Pahang, Malaysia",
-      "lat": 3.94836,
-      "lon": 102.366632,
-      "aqi": 25
-    },
-    {
-      "name": "White Elephant Park, Yala, Thailand (สนามโรงพิธีช้างเผือก ยะลา)",
-      "lat": 6.546205,
-      "lon": 101.283137,
-      "aqi": 40
-    },
-    {
-      "name": "Nilai, Negeri Sembilan, Malaysia",
-      "lat": 2.821692,
-      "lon": 101.811486,
-      "aqi": 33
-    },
-    {
-      "name": "Kuala Selangor, Selangor, Malaysia",
-      "lat": 3.321308,
-      "lon": 101.256242,
-      "aqi": 33
-    },
-    {
-      "name": "Seri Manjung, Perak, Malaysia",
-      "lat": 4.200344,
-      "lon": 100.663358,
-      "aqi": 39
-    },
-    {
-      "name": "Jalan Tasek, Ipoh, Perak, Malaysia",
-      "lat": 4.629444,
-      "lon": 101.11665,
-      "aqi": 52
-    },
-    {
-      "name": "Samarahan, Sarawak, Malaysia",
-      "lat": 1.454853,
-      "lon": 110.491505,
-      "aqi": 39
-    },
-    {
-      "name": "Pengerang, Johor, Malaysia",
-      "lat": 1.389489,
-      "lon": 104.149586,
-      "aqi": 21
-    },
-    {
-      "name": "Tangkak, Johor, Malaysia",
-      "lat": 2.294794,
-      "lon": 102.571595,
-      "aqi": 34
-    },
-    {
-      "name": "Paka, Terengganu, Malaysia",
-      "lat": 4.598064,
-      "lon": 103.434819,
-      "aqi": 18
-    },
-    {
-      "name": "City Hall, Narathiwat, Thailand (ศาลากลางจังหวัดนราธิวาส)",
-      "lat": 6.426853,
-      "lon": 101.823388,
-      "aqi": 41
-    },
-    {
-      "name": "Phiman, Satun, Satun, Thailand (ต.พิมาน อ.เมือง จ.สตูล)",
-      "lat": 6.624747,
-      "lon": 100.066159,
-      "aqi": 37
-    },
-    {
-      "name": "Kangar, Perlis, Malaysia",
-      "lat": 6.429922,
-      "lon": 100.211069,
-      "aqi": 38
-    },
-    {
-      "name": "Keningau, Sabah, Malaysia",
-      "lat": 5.339317,
-      "lon": 116.163658,
-      "aqi": 54
-    },
-    {
-      "name": "Samalaju, Sarawak, Malaysia",
-      "lat": 3.537059,
-      "lon": 113.295168,
-      "aqi": 57
-    },
-    {
-      "name": "Labuan, Wilayah Persekutuan, Malaysia",
-      "lat": 5.298107,
-      "lon": 115.232106,
-      "aqi": 54
-    },
-    {
-      "name": "Balok Baru, Kuantan, Pahang, Malaysia",
-      "lat": 3.960644,
-      "lon": 103.382158,
-      "aqi": 38
-    },
-    {
-      "name": "Banting, Selangor, Malaysia",
-      "lat": 2.816689,
-      "lon": 101.623158,
-      "aqi": 37
-    },
-    {
-      "name": "Petaling Jaya, Selangor, Malaysia",
-      "lat": 3.133169,
-      "lon": 101.608011,
+      "name": "Perai, Pulau Pinang, Malaysia",
+      "lat": 5.329358,
+      "lon": 100.443475,
       "aqi": 55
     },
     {
@@ -194,88 +20,160 @@
       "aqi": 42
     },
     {
-      "name": "Sri Aman, Sarawak, Malaysia",
-      "lat": 1.219656,
-      "lon": 111.464792,
-      "aqi": 30
+      "name": "Kota Kinabalu, Sabah, Malaysia",
+      "lat": 5.89372,
+      "lon": 116.04327,
+      "aqi": 53
     },
     {
-      "name": "Bukit Rambai, Melaka, Malaysia",
-      "lat": 2.258519,
-      "lon": 102.172683,
-      "aqi": 26
+      "name": "Seremban, Negeri Sembilan, Malaysia",
+      "lat": 2.723381,
+      "lon": 101.968497,
+      "aqi": 18
+    },
+    {
+      "name": "Balok Baru, Kuantan, Pahang, Malaysia",
+      "lat": 3.960644,
+      "lon": 103.382158,
+      "aqi": 32
     },
     {
       "name": "Miri",
       "lat": 4.333131,
       "lon": 113.99486,
+      "aqi": 20
+    },
+    {
+      "name": "Labuan, Wilayah Persekutuan, Malaysia",
+      "lat": 5.298107,
+      "lon": 115.232106,
+      "aqi": 53
+    },
+    {
+      "name": "Batu Pahat, Johor, Malaysia",
+      "lat": 1.919323,
+      "lon": 102.866618,
+      "aqi": 21
+    },
+    {
+      "name": "Kota Bharu, Kelantan, Malaysia",
+      "lat": 6.147431,
+      "lon": 102.249236,
+      "aqi": 33
+    },
+    {
+      "name": "Seri Manjung, Perak, Malaysia",
+      "lat": 4.200344,
+      "lon": 100.663358,
+      "aqi": 28
+    },
+    {
+      "name": "Bakar Arang, Sg. Petani, Kedah, Malaysia",
+      "lat": 5.629631,
+      "lon": 100.467771,
+      "aqi": 53
+    },
+    {
+      "name": "Langkawi, Kedah, Malaysia",
+      "lat": 6.331539,
+      "lon": 99.85846,
       "aqi": 31
     },
     {
       "name": "Sandakan, Sabah, Malaysia",
       "lat": 5.864467,
       "lon": 118.091089,
-      "aqi": 40
+      "aqi": 45
     },
     {
-      "name": "Langkawi, Kedah, Malaysia",
-      "lat": 6.331539,
-      "lon": 99.85846,
-      "aqi": 35
-    },
-    {
-      "name": "Tanah Merah, Kelantan, Malaysia",
-      "lat": 5.811172,
-      "lon": 102.1345,
-      "aqi": 47
-    },
-    {
-      "name": "Perai, Pulau Pinang, Malaysia",
-      "lat": 5.329358,
-      "lon": 100.443475,
-      "aqi": 53
-    },
-    {
-      "name": "Minden, Pulau Pinang, Malaysia",
-      "lat": 5.356211,
-      "lon": 100.30792,
-      "aqi": 51
-    },
-    {
-      "name": "Bakar Arang, Sg. Petani, Kedah, Malaysia",
-      "lat": 5.629631,
-      "lon": 100.467771,
-      "aqi": 54
-    },
-    {
-      "name": "Mukah, Sarawak, Malaysia",
-      "lat": 2.883238,
-      "lon": 112.019742,
-      "aqi": 22
-    },
-    {
-      "name": "Pasir Gudang, Johor, Malaysia",
-      "lat": 1.470122,
-      "lon": 103.893456,
-      "aqi": 31
+      "name": "Rompin, Pahang, Malaysia",
+      "lat": 2.926645,
+      "lon": 103.419198,
+      "aqi": 16
     },
     {
       "name": "Pelabuhan Kelang, Selangor, Malaysia",
       "lat": 3.014889,
       "lon": 101.413111,
-      "aqi": 63
+      "aqi": 62
+    },
+    {
+      "name": "Kuala Terengganu, Terengganu, Malaysia",
+      "lat": 5.308094,
+      "lon": 103.120392,
+      "aqi": 32
+    },
+    {
+      "name": "Cheras,Kuala Lumpur, Wilayah Persekutuan, Malaysia",
+      "lat": 3.106236,
+      "lon": 101.717917,
+      "aqi": 54
+    },
+    {
+      "name": "Paka, Terengganu, Malaysia",
+      "lat": 4.598064,
+      "lon": 103.434819,
+      "aqi": 19
+    },
+    {
+      "name": "City Hall, Narathiwat, Thailand (ศาลากลางจังหวัดนราธิวาส)",
+      "lat": 6.426853,
+      "lon": 101.823388,
+      "aqi": 59
+    },
+    {
+      "name": "White Elephant Park, Yala, Thailand (สนามโรงพิธีช้างเผือก ยะลา)",
+      "lat": 6.546205,
+      "lon": 101.283137,
+      "aqi": 48
     },
     {
       "name": "Kimanis, Sabah, Malaysia",
       "lat": 5.538225,
       "lon": 115.850556,
-      "aqi": 20
+      "aqi": 19
     },
     {
-      "name": "Kota Bharu, Kelantan, Malaysia",
-      "lat": 6.147431,
-      "lon": 102.249236,
-      "aqi": 46
+      "name": "Samarahan, Sarawak, Malaysia",
+      "lat": 1.454853,
+      "lon": 110.491505,
+      "aqi": 35
+    },
+    {
+      "name": "Pengerang, Johor, Malaysia",
+      "lat": 1.389489,
+      "lon": 104.149586,
+      "aqi": 16
+    },
+    {
+      "name": "Port Dickson, Negeri Sembilan, Malaysia",
+      "lat": 2.441383,
+      "lon": 101.866858,
+      "aqi": 25
+    },
+    {
+      "name": "Jalan Tasek, Ipoh, Perak, Malaysia",
+      "lat": 4.629444,
+      "lon": 101.11665,
+      "aqi": 50
+    },
+    {
+      "name": "Kangar, Perlis, Malaysia",
+      "lat": 6.429922,
+      "lon": 100.211069,
+      "aqi": 34
+    },
+    {
+      "name": "Temerloh, Pahang, Malaysia",
+      "lat": 3.471603,
+      "lon": 102.376406,
+      "aqi": 12
+    },
+    {
+      "name": "Petaling Jaya, Selangor, Malaysia",
+      "lat": 3.133169,
+      "lon": 101.608011,
+      "aqi": 55
     },
     {
       "name": "Kg. Air Putih, Taiping, Perak, Malaysia",
@@ -284,40 +182,94 @@
       "aqi": 53
     },
     {
-      "name": "Kota Kinabalu, Sabah, Malaysia",
-      "lat": 5.89372,
-      "lon": 116.04327,
-      "aqi": 52
+      "name": "Tawau, Sabah, Malaysia",
+      "lat": 4.249786,
+      "lon": 117.935864,
+      "aqi": 40
     },
     {
-      "name": "Temerloh, Pahang, Malaysia",
-      "lat": 3.471603,
-      "lon": 102.376406,
-      "aqi": 15
+      "name": "Sarikei, Sarawak, Malaysia",
+      "lat": 2.132809,
+      "lon": 111.52287,
+      "aqi": 37
     },
     {
-      "name": "Kluang, Johor, Malaysia",
-      "lat": 2.037882,
-      "lon": 103.312063,
+      "name": "Mukah, Sarawak, Malaysia",
+      "lat": 2.883238,
+      "lon": 112.019742,
+      "aqi": 26
+    },
+    {
+      "name": "Pasir Gudang, Johor, Malaysia",
+      "lat": 1.470122,
+      "lon": 103.893456,
+      "aqi": 32
+    },
+    {
+      "name": "S K Jalan Pegoh, Ipoh, Perak, Malaysia",
+      "lat": 4.553336,
+      "lon": 101.080236,
+      "aqi": 48
+    },
+    {
+      "name": "Kapit, Sarawak, Malaysia",
+      "lat": 2.014498,
+      "lon": 112.92736,
       "aqi": 21
     },
     {
-      "name": "Kuala Lumpur",
-      "lat": 3.139003,
-      "lon": 101.686855,
-      "aqi": 61
+      "name": "Sri Aman, Sarawak, Malaysia",
+      "lat": 1.219656,
+      "lon": 111.464792,
+      "aqi": 33
+    },
+    {
+      "name": "Bukit Rambai, Melaka, Malaysia",
+      "lat": 2.258519,
+      "lon": 102.172683,
+      "aqi": 28
+    },
+    {
+      "name": "Indera Mahkota, Kuantan, Pahang, Malaysia",
+      "lat": 3.819217,
+      "lon": 103.29655,
+      "aqi": 16
+    },
+    {
+      "name": "Segamat, Johor, Malaysia",
+      "lat": 2.493914,
+      "lon": 102.862694,
+      "aqi": 20
     },
     {
       "name": "Tanjung Malim, Perak, Malaysia",
       "lat": 3.687758,
       "lon": 101.524494,
+      "aqi": 39
+    },
+    {
+      "name": "Tanah Merah, Kelantan, Malaysia",
+      "lat": 5.811172,
+      "lon": 102.1345,
+      "aqi": 32
+    },
+    {
+      "name": "Alor Setar, Kedah, Malaysia",
+      "lat": 6.137244,
+      "lon": 100.346815,
       "aqi": 42
     },
     {
-      "name": "Kemaman, Terengganu, Malaysia",
-      "lat": 4.262121,
-      "lon": 103.425778,
-      "aqi": 22
+      "name": "Phiman, Satun, Satun, Thailand (ต.พิมาน อ.เมือง จ.สตูล)",
+      "lat": 6.624747,
+      "lon": 100.066159,
+      "aqi": 52
+    },
+    {
+      "name": "Samalaju, Sarawak, Malaysia",
+      "lat": 3.537059,
+      "lon": 113.295168,
+      "aqi": 56
     },
     {
       "name": "Miri, Sarawak, Malaysia",
@@ -326,46 +278,94 @@
       "aqi": 35
     },
     {
-      "name": "Sibu, Sarawak, Malaysia",
-      "lat": 2.314408,
-      "lon": 111.831916,
-      "aqi": 43
+      "name": "Jerantut, Pahang, Malaysia",
+      "lat": 3.94836,
+      "lon": 102.366632,
+      "aqi": 18
     },
     {
-      "name": "Cheras,Kuala Lumpur, Wilayah Persekutuan, Malaysia",
-      "lat": 3.106236,
-      "lon": 101.717917,
-      "aqi": 55
+      "name": "Besut, Terengganu, Malaysia",
+      "lat": 5.748449,
+      "lon": 102.515632,
+      "aqi": 24
     },
     {
-      "name": "Kapit, Sarawak, Malaysia",
-      "lat": 2.014498,
-      "lon": 112.92736,
-      "aqi": 25
+      "name": "Rusamilae, Mueang, Pattani, Thailand (ต.รูสะมิแล อ.เมือง จ.ปัตตานี)",
+      "lat": 6.8732,
+      "lon": 101.22251,
+      "aqi": 40
     },
     {
-      "name": "Segamat, Johor, Malaysia",
-      "lat": 2.493914,
-      "lon": 102.862694,
-      "aqi": 22
-    },
-    {
-      "name": "Seremban, Negeri Sembilan, Malaysia",
-      "lat": 2.723381,
-      "lon": 101.968497,
-      "aqi": 20
+      "name": "Limbang, Sarawak, Malaysia",
+      "lat": 4.758891,
+      "lon": 115.013667,
+      "aqi": 32
     },
     {
       "name": "Larkin Lama, Johor, Malaysia",
       "lat": 1.494625,
       "lon": 103.735975,
-      "aqi": 30
+      "aqi": 28
     },
     {
-      "name": "Rompin, Pahang, Malaysia",
-      "lat": 2.926645,
-      "lon": 103.419198,
-      "aqi": 16
+      "name": "Banting, Selangor, Malaysia",
+      "lat": 2.816689,
+      "lon": 101.623158,
+      "aqi": 59
+    },
+    {
+      "name": "Minden, Pulau Pinang, Malaysia",
+      "lat": 5.356211,
+      "lon": 100.30792,
+      "aqi": 48
+    },
+    {
+      "name": "Keningau, Sabah, Malaysia",
+      "lat": 5.339317,
+      "lon": 116.163658,
+      "aqi": 47
+    },
+    {
+      "name": "Kuala Selangor, Selangor, Malaysia",
+      "lat": 3.321308,
+      "lon": 101.256242,
+      "aqi": 29
+    },
+    {
+      "name": "Kemaman, Terengganu, Malaysia",
+      "lat": 4.262121,
+      "lon": 103.425778,
+      "aqi": 20
+    },
+    {
+      "name": "Seberang Jaya 2, Perai, Pulau Pinang, Malaysia",
+      "lat": 5.39817,
+      "lon": 100.403947,
+      "aqi": 53
+    },
+    {
+      "name": "Sibu, Sarawak, Malaysia",
+      "lat": 2.314408,
+      "lon": 111.831916,
+      "aqi": 36
+    },
+    {
+      "name": "Kluang, Johor, Malaysia",
+      "lat": 2.037882,
+      "lon": 103.312063,
+      "aqi": 18
+    },
+    {
+      "name": "Tangkak, Johor, Malaysia",
+      "lat": 2.294794,
+      "lon": 102.571595,
+      "aqi": 33
+    },
+    {
+      "name": "Nilai, Negeri Sembilan, Malaysia",
+      "lat": 2.821692,
+      "lon": 101.811486,
+      "aqi": 31
     }
   ]
 }
