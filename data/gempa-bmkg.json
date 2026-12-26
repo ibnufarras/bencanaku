@@ -2,6 +2,18 @@
   "Infogempa": {
     "gempa": [
       {
+        "Tanggal": "27 Des 2026",
+        "Jam": "04:08:33 WIB",
+        "DateTime": "2026-12-26T21:08:33+00:00",
+        "Coordinates": "-7.19,123.47",
+        "Lintang": "7.19 LS",
+        "Bujur": "123.47 BT",
+        "Magnitude": "5.6",
+        "Kedalaman": "679 km",
+        "Wilayah": "136 km TimurLaut LARANTUKA-NTT",
+        "Potensi": "Tidak berpotensi tsunami"
+      },
+      {
         "Tanggal": "26 Des 2026",
         "Jam": "04:52:21 WIB",
         "DateTime": "2026-12-25T21:52:21+00:00",
@@ -168,20 +180,8 @@
         "Kedalaman": "10 km",
         "Wilayah": "31 km BaratLaut PULAUPANJANG-NTB",
         "Potensi": "Tidak berpotensi tsunami"
-      },
-      {
-        "Tanggal": "07 Des 2026",
-        "Jam": "00:33:58 WIB",
-        "DateTime": "2026-12-06T17:33:58+00:00",
-        "Coordinates": "-10.36,122.57",
-        "Lintang": "10.36 LS",
-        "Bujur": "122.57 BT",
-        "Magnitude": "5.3",
-        "Kedalaman": "28 km",
-        "Wilayah": "74 km BaratLaut ROTENDAO-NTT",
-        "Potensi": "Tidak berpotensi tsunami"
       }
     ]
   },
-  "fetchedAtUTC": "2026-12-26T17:56:38Z"
+  "fetchedAtUTC": "2026-12-26T21:31:17Z"
 }
